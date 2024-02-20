@@ -8,7 +8,7 @@ Second, type `cmd` in the textbox of the window and press `Enter` and you will s
 
 ![Screenshot 2024-02-20 100248](https://github.com/Unqualified-Developers/Lottery/assets/109074663/80bf6c06-9edd-47c8-bbb5-88aaf9c6016f)
 
-Third, `type the code below` and press `Enter` in the `cmd` window.
+Third, type `the code below` and press `Enter` in the `cmd` window.
 
 ```batch
 systeminfo
