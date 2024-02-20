@@ -14,7 +14,7 @@ Finally, Find the line which starts with `System Type` and ypu can see the `syst
 
 For example, my PC is `x64` which means you'd better choose the file which contains `amd64`.
 
-If you `can't find` a file suitable for your computer, just choose the file `Lottery.exe` or the file which contains `Any CPU` in `README.md`.
+If you `can't find` a file suitable for your computer or the file downloaded `didn't work`, just choose the file `Lottery.exe` or the file which contains `Any CPU` in `README.md`.
 
 # Too Complicated! I Want to Do Nothing!
 
