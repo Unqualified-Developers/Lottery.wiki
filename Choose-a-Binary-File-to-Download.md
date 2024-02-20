@@ -14,9 +14,9 @@ Third, type `the code below` and press `Enter` in the `cmd` window.
 systeminfo
 ```
 
-Finally, find the line which starts with `System Type` and ypu can see the `system architecture`.
+Finally, find the line which starts with `System Type` and you can see the `system architecture`.
 
-For example, my PC is `x64` which means you'd better choose the file which contains `amd64`.
+For example, my computer is `x64` which means you'd better choose the file which contains `amd64`.
 
 If you `can't find` a file suitable for your computer or the file downloaded `didn't work`, do as `Another Way` do below.
 
