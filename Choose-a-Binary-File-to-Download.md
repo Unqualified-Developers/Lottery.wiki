@@ -18,4 +18,4 @@ If you `can't find` a file suitable for your computer or the file downloaded `di
 
 # Another Way
 
-Just choose the file `Lottery.exe` in the [Release Page](https://github.com/Unqualified-Developers/Lottery/releases) or the file which contains `Any CPU` in `README.md`. However, the file is `larger` than others.
+Just choose the file `Lottery.exe` in the [Release Page](https://github.com/Unqualified-Developers/Lottery/releases) or the file which contains `Any CPU` in [README.md](https://github.com/Unqualified-Developers/Lottery/blob/main/README.md). However, the file is `larger` than others.
