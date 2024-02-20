@@ -8,9 +8,13 @@ Second, type `cmd` in the textbox of the window and press `Enter` and you will s
 
 ![Screenshot 2024-02-20 100248](https://github.com/Unqualified-Developers/Lottery/assets/109074663/80bf6c06-9edd-47c8-bbb5-88aaf9c6016f)
 
-Third, Type `systeminfo` and press `Enter` in the `cmd` window.
+Third, `type the code below` and press `Enter` in the `cmd` window.
 
-Finally, Find the line which starts with `System Type` and ypu can see the `system architecture`.
+```batch
+systeminfo
+```
+
+Finally, find the line which starts with `System Type` and ypu can see the `system architecture`.
 
 For example, my PC is `x64` which means you'd better choose the file which contains `amd64`.
 
