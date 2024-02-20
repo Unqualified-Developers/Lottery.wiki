@@ -13,3 +13,8 @@ Third, Type `systeminfo` and press `Enter` in the `cmd` window.
 Finally, Find the line which starts with `System Type` and ypu can see the `system architecture`.
 
 For example, my PC is `x64` which means you'd better choose the file which contains `amd64`.
+
+# Too Complicated! I Want to Do Nothing!
+
+Just choose the file `Lottery.exe` or the file which contains `Any CPU` in `README.md`.
+
