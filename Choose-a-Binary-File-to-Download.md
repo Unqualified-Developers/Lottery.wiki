@@ -4,7 +4,7 @@ First, press `Windows` and `R` on your keyboard at the same time to open the `Ru
 
 ![Screenshot 2024-02-20 100306](https://github.com/Unqualified-Developers/Lottery/assets/109074663/992478dc-28ab-41a2-a6fb-b22e4b811cb4)
 
-Second, type `cmd` in the textbox of the window and press `Enter` or click the button `Run` and you will see the `cmd` window.
+Second, type `cmd` in the textbox of the window and press `Enter` or click the button `OK` and you will see the `cmd` window.
 
 ![Screenshot 2024-02-20 100248](https://github.com/Unqualified-Developers/Lottery/assets/109074663/80bf6c06-9edd-47c8-bbb5-88aaf9c6016f)
 
